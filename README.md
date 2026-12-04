@@ -20,7 +20,8 @@ El proceso consiste en realizar las operaciones necesarias para calcular el pago
 Son los resultados que el programa muestra después de realizar los cálculos
 Subtotal, Descuento, Recargo y Total a pagar
 # Imagen antes de ingresar los datos
-|[](https://github.com/yr2024-1104/imagenes/blob/main/Captura%20de%20pantalla%202026-12-03%20200358.png)
+![](https://github.com/yr2024-1104/imagenes/blob/main/Captura%20de%20pantalla%202026-12-03%20200358.png)
 # Imagen despues de de ingresar los datos
-
+![](https://github.com/yr2024-1104/imagenes/blob/main/Captura%20de%20pantalla%202026-12-03%20200552.png)
 # Imangen de mensage de validacion
+![](https://github.com/yr2024-1104/imagenes/blob/main/Captura%20de%20pantalla%202026-12-03%20200614.png)
